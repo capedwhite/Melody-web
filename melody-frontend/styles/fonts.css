@@ -1,0 +1,20 @@
+/* Melody global typography tokens & reusable helpers.
+   Import this file anywhere in the project or rely on app/globals.css. */
+
+:root {
+  --font-display: var(--font-instrument-serif), "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-body: var(--font-plus-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-code: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+}
+
+.font-display-sans {
+  font-family: var(--font-body);
+}
+
+.font-code {
+  font-family: var(--font-code);
+}
